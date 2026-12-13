@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme {
+  --color-marron: #795548; --color-marron-fonce: #4e342e; --color-nuit: #172554;
+  --color-encre: #111111; --color-fond: #f5f6f8; --color-trait: #e5e7eb; --color-discret: #64748b;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+}
+body { @apply bg-fond text-encre font-sans; }
+@layer components {
+  .champ { @apply mt-1 mb-4 w-full rounded-lg border border-trait bg-white p-3; }
+  .bouton { @apply w-full rounded-lg bg-marron p-3 font-semibold text-white hover:bg-marron-fonce active:opacity-80; }
+  .panneau { @apply mx-auto my-8 max-w-md rounded-xl border border-trait bg-white p-6; }
+}
