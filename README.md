@@ -18,4 +18,4 @@ Dans Supabase Auth, renseigner l’URL du site.
 
 ## Reste à faire sur la fondation
 Invitation des employés, PIN et appareils, gestion des rôles, affectation par établissement,
-niveau « restaurant/enseigne », test sur un vrai projet Supabase.
+niveau « restaurant/enseigne », test sur un vrai projet Supabase.m
